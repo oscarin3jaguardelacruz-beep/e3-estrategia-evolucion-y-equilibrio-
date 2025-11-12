@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E3 | Estrategia, Equilibrio, Evolución</title>
+    <style>
+        /* ===== Estilos generales ===== */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #023047;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+        }
+        header img {
+            width: 100px;
+            height: auto;
+            display: block;
+            margin: 0 auto 15px auto;
+        }
+        header h1 {
+            margin: 10px 0 5px 0;
+            font-size: 2em;
+        }
+        header p {
+            margin: 0;
+            font-size: 1.1em;
+        }
+        nav {
+            background-color: #219ebc;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 15px 25px;
+            display: inline-block;
+            font-weight: bold;
+        }
+        nav a:hover {
+            background-color: #8ecae6;
+        }
+        section {
+            padding: 50px 20px;
+            text-align: center;
+        }
+        section h2 {
+            color: #023047;
+            margin-bottom: 20px;
+        }
+        /* Sección de inicio con imagen de fondo */
+        #inicio {
+            background: url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1350&q=80') no-repeat center center/cover;
+            color: white;
+            padding: 100px 20px;
+        }
+        #inicio h2, #inicio p {
+            text-shadow: 1px 1px 4px rgba(0,0,0,0.6);
+        }
+        .servicios {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+        }
+        .servicio {
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            width: 280px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .servicio img {
+            width: 100%;
+            border-radius: 10px;
+            height: 160px;
+            object-fit: cover;
+            margin-bottom: 15px;
+        }
+        /* ===== Galería de trabajos ===== */
+        .galeria {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+        }
+        .galeria img {
+            width: 300px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+            transition: transform 0.3s;
+        }
+        .galeria img:hover {
+            transform: scale(1.05);
+        }
+        footer {
+            background-color: #023047;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-size: 0.9em;
+        }
+        /* Adaptación a pantallas pequeñas */
+        @media (max-width: 600px) {
+            .servicio {
+                width: 90%;
+            }
+            .galeria img {
+                width: 90%;
+                height: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+                <h1>E3: Estrategia • Equilibrio • Evolución</h1>
+        <p>Construimos el futuro de tu negocio con equilibrio y visión estratégica.</p>
+    </header>
+
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#trabajos">Trabajos</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <section id="inicio">
+        <h2>Bienvenido a E3</h2>
+        <p>Somos una empresa dedicada a ofrecer soluciones estratégicas que impulsan el crecimiento, la innovación y el equilibrio organizacional.</p>
+    </section>
+
+    <section id="servicios">
+        <h2>Nuestros Servicios</h2>
+        <div class="servicios">
+            <div class="servicio">
+                <img src="imagenes/Strategic-consulting.jpg" alt="Consultoría Estratégica">
+                <h3>Consultoría Estratégica</h3>
+                <p>Diseñamos estrategias personalizadas para maximizar el potencial de tu empresa.</p>
+            </div>
+            <div class="servicio">
+                <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=600&q=80" alt="Desarrollo Organizacional">
+                <h3>Desarrollo Organizacional</h3>
+                <p>Impulsamos el equilibrio interno y la eficiencia de tu equipo de trabajo.</p>
+            </div>
+            <div class="servicio">
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600&q=80" alt="Transformación Digital">
+                <h3>Transformación Digital</h3>
+                <p>Te ayudamos a evolucionar con las últimas herramientas tecnológicas y tendencias digitales.</p>
+            </div>
+        </div>
+    </section>
+
+   <section id="trabajos">
+    <h2>Algunos de nuestros trabajos</h2>
+    <div class="galeria">
+        <img src="imagenes/trabajo1.jpeg" alt="Ejemplo de trabajo 1">
+        <img src="imagenes/trabajo2.jpeg" alt="Ejemplo de trabajo 2">
+        <img src="imagenes/trabajo3.jpeg" alt="Ejemplo de trabajo 3">
+        <img src="imagenes/trabajo4.jpeg" alt="Ejemplo de trabajo 4">
+    </div>
+</section>
+<
+
+    <section id="nosotros">
+        <h2>Sobre Nosotros</h2>
+        <p>En <strong>E3</strong> creemos que el éxito se alcanza con una estrategia sólida, un equilibrio humano y una evolución constante.  
+        Nuestro equipo multidisciplinario combina experiencia empresarial, innovación y compromiso con cada cliente.</p>
+    </section>
+
+    <section id="contacto">
+        <h2>Contáctanos</h2>
+        <p>📧 <a href="mailto:contacto@e3empresa.com">contacto@e3empresa.com</a></p>
+        <p>📞 +52 55 1234 5678</p>
+        <p>📍 Ciudad de México, México</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 E3 Estrategia Equilibrio Evolución | Todos los derechos reservados</p>
+    </footer>
+
+</body>
+</html>
